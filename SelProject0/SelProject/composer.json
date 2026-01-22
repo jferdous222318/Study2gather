@@ -1,0 +1,13 @@
+{
+    "name": "yourvendor/ct-management-system",
+    "description": "Class Test Management System with AI/ML features",
+    "require": {
+        "mongodb/mongodb": "^1.15"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
+
